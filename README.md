@@ -85,6 +85,10 @@ com.auditoria.sistema
 └── exception       (manejo centralizado de errores)
 ```
 
-## Uso de Inteligencia Artificial
+## Declaración de uso de Inteligencia Artificial
 
-Este proyecto fue desarrollado con el apoyo de **Claude Code** (Anthropic) como herramienta de IA, utilizada para guiar el análisis del problema, el diseño del modelo de datos y la definición de la arquitectura mediante un proceso iterativo de preguntas y decisiones tomadas por el autor.
+**Herramienta utilizada:** Claude Code (modelo Claude Sonnet 5, Anthropic).
+
+**Alcance de utilización:** Se usó como guía conversacional durante la fase de análisis y diseño del proyecto — identificación del problema, definición de requerimientos, diseño del modelo de datos y elección de la arquitectura. En cada punto de decisión (modelo de roles, relación entre checklist y documento, forma de almacenar los archivos, estilo de arquitectura) la IA planteó opciones con sus ventajas y desventajas; el autor fue quien decidió y confirmó cada una antes de continuar. No se usó para generar el documento final de forma directa ni para producir código sin participación del autor.
+
+El registro detallado del proceso de consultas (prompts, objetivo de cada uno, información obtenida y cómo cada consulta llevó a la siguiente) está en [`TRAZABILIDAD-IA.md`](./TRAZABILIDAD-IA.md).
