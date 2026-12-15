@@ -21,3 +21,35 @@ Generado a partir de la conversación real sostenida con **Claude Code** (Anthro
 | 15 | Solicitud de armar el repositorio en GitHub con un README que reúna los 5 entregables | Dejar evidencia formal y pública del trabajo de análisis y diseño | Se generó `README.md` con los 5 entregables y se creó/publicó el repositorio público `auditoria-archivos-sistema` | Se generó este registro de trazabilidad como cierre del proceso |
 
 **Nota de verificación:** Las decisiones de diseño (modelo de roles, relación checklist–documento, almacenamiento de archivos, estilo de arquitectura) no se tomaron por sugerencia única de la IA: en cada caso se plantearon opciones con sus ventajas y desventajas, y fue el autor quien decidió y confirmó antes de avanzar al siguiente punto.
+
+## Prompts literales (texto exacto escrito por el autor)
+
+Transcritos tal como se escribieron, incluyendo errores de tipeo, como evidencia de autoría. Agrupados por el número de fila de la tabla anterior.
+
+**1.** *"Requerimientos Modelo de base de datos Arquitectura a usar Descripción general del proyecto Objetivo final NOTA: la Tecnologia a usar es Spring Boot mira quiero que me guies y ayudes a organizar este problema para poder desarrollar el sistema vamos desglosando todo poco a poco para poder cumplir los requerimientos y los entregables para presentarle quiero que me guies a hacerlo"* (adjuntando captura de pantalla con los requerimientos) → *"es que lo que te mencione es lo que debo entregar del sistema que tengo que hacer y necesito tu ayuda para desglosarlo"*
+
+**2–3.** Respuestas a preguntas guía: proyecto nuevo y separado / individual con rúbrica / empezar por Objetivo y Descripción → *"C:\Users\Marcelo\Downloads\Herramientas Informaticas para el Despliegue de diagramas PEA TERCERO (1).pdf esa es las indicaciones generales de la materia"*
+
+**4.** *"este sistema como dice es para auditoria o asesoria lo cual es resolver el problema que tiene con el desorden de la documentacion que le llega por distintas vias como por ws gmail o presencial y necesita que todo se aloje en un solo lugar y se organice por lo que cada usuario necesite y por carpetas de cada usuario o sea quedaria separado por usuario y en los usuarios tendria los archivos de cada uno y luego una especie de list que indica que documento o que falta no se si entyendas mi idea y luego si hace falta o no entiendes algo preguntamelo que tu solo vas a serme como guia y correccion de este ya que quiero saber que hago y como funciona"*
+
+**5.** *"explicame que es el rbac y la diferencia con lo que me estas recomendando"*
+
+**6.** *"no seria mas bien un sistema donde el cliente suba sus archivos que el propio sistema le pide los cuales son puestos por el auditor o asesor y y el cliente puede ver el cheklist aparte de aplicar tmb esto que el profe pidio y el sistema los ordene automaticamenrte"*
+
+**7.** *"la subida de archivos que sea directamente al sistema o sea que el cliente entre y dentro del sistema agregar los archivos y que de ahi se organicen creo que haceindo eso el sistea se vuele mas facil"*
+
+**8.** *"el obejtivo : diseñar un sistema para la organizacion de archivos entre auditor y cliente"* → *"diseñar un sistema de organizacion de archivos automatizados para evitar la desorganizacion y perdida de documentos de los clientes durante la asesoria de documentacion usando el sistema como recepcion de archivos y organizacion automatica con cheklist incluido para visualizacion de datos faltantes o datos completados"* → *"sí, así quedó bien"*
+
+**9.** *"el auditor recibe constantemente los archivos de sus clientes desordena desde diferentes medios complicando que documentos faltan o de que cliente son y asi el usuario terminando reenviando archivos que ya envio o no enviando archivos faltantes. Con el sistema buscamos automatizar el flujo de recepcion de archivos haciendo que el auditor cree el cheklist y el usuario o cliente viendo de manera practica que archivos debe subir al sistema el cual los organiza automaticamente asi consiguiendo un mayor orden y quitando la perdida y repeticion de archivos"* → *"si el sistema tiene que tener admin el que es el que controla todo y arregla bugs"*
+
+**10.** *"el sistema usara postgres ya que debe usar base de datos relacionales y en la seguridad debe manejar el jwt para tener una seguridad de cada cliente para que no entre y no si si cabe la posibiliddad de que me des a base de lo que son mis conocimmientos que otra opcion de seguridad recomiendas"*
+
+**11.** *"en el 1 si los datos adicionales se pueden guardar una unicavez en el perfil ya que son datos como la cedua o ruc que no van a cambiar y que eso lo pueda ver el auditor y el admin para tmb poder saber y lo del cheklist debe funcionnar de manera que el usario suba el archivo pero en caso de no ser equivocavion o correcion lo pueda borrar y subir el otro archivo y no hay necesidad de guardadr un historial unicamente antes de subir el mismo archivo seria borrar para que deje subirlo y no dejar dos archivos que cumplan un solo cheklist"*
+
+**12.** *"el auditor eligue libremente lo que hay que poner pero si habra opciones predefinidas como ayuda o guia"*
+
+**13.** *"cual es la mjor opcion y explicame"*
+
+**14.** *"no dijo nada específico, sigamos con capas y explicame mejor"*
+
+**15.** *"ahora ayudame con los entregables y lo subes a un repositorio de githhub como en un redme"* → *"y no te olvides de la declaracion de ia q el profe pedia en la rubrica q te pase"* → *"agrega los prompts use"*
